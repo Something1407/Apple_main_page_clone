@@ -1,0 +1,598 @@
+@font-face {
+    font-family: 'SF Pro Text';
+    src: local('SF Pro Text'), local('SF-Pro-Text'), url('path/to/your/font/SF-Pro-Text.woff2') format('woff2');
+}
+
+@import url('https://fonts.cdnfonts.com/css/san-francisco-pro');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'SF Pro Text', sans-serif;
+}
+
+/* background color */
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+/* Nav bar */
+.nav {
+    width: 100%;
+    height: 40px;
+    color: rgba(255, 255, 255, 0.696);
+    display: flex;
+    background-color: #181818ce;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    margin: auto;
+}
+
+/* bank skim bar */
+.skim {
+    background-color: #1d1d1f;
+    color: white;
+    margin-top: 40px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.skim a:nth-child(3),
+.cart-inside p a {
+    color: #0071E3;
+    text-decoration: none;
+}
+
+.skim a:nth-child(3):hover,
+.cart-inside p a:hover {
+    color: #0071E3;
+    text-decoration: underline;
+}
+
+.skim a:nth-child(2):hover {
+    color: #0071E3;
+    text-decoration: none;
+}
+
+.skim a:nth-child(2) {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hover effect of svg's */
+.hoversvg svg:hover {
+    fill: white;
+}
+
+
+/* Store button animation and styles */
+.store-inside,
+.mac-inside,
+.Accessories-inside,
+.AirPodes-inside,
+.Entertainment-inside,
+.iPad-inside,
+.iPhone-inside,
+.watch-inside,
+.tvhome-inside,
+.Support-inside {
+    height: 350px;
+    background-color: black;
+    display: flex;
+    width: 1213px;
+    flex-direction: row;
+    gap: 20px;
+    color: white;
+    margin-top: -39px;
+    padding-top: 80px;
+    position: absolute;
+    position: fixed;
+    top: 10px;
+    z-index: 1;
+    padding-left: 323px;
+    transform: translatey(-550px);
+    transition: transform 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+
+
+.store-inside ul:first-child li,
+.Accessories-inside ul:first-child li,
+.AirPodes-inside ul:first-child li,
+.Entertainment-inside ul:first-child li,
+.iPad-inside ul:first-child li,
+.iPhone-inside ul:first-child li,
+.mac-inside ul:first-child li,
+.watch-inside ul:first-child li,
+.tvhome-inside ul:first-child li,
+.Support-inside ul:first-child li,
+.cart-inside div h2 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 600;
+    padding-right: 50px;
+}
+
+.store-inside ul:nth-child(2) li,
+.store-inside ul:nth-child(3) li,
+.Accessories-inside ul:nth-child(2) li,
+.Accessories-inside ul:nth-child(3) li,
+.AirPodes-inside ul:nth-child(2) li,
+.AirPodes-inside ul:nth-child(3) li,
+.Entertainment-inside ul:nth-child(2) li,
+.Entertainment-inside ul:nth-child(3) li,
+.iPad-inside ul:nth-child(2) li,
+.iPad-inside ul:nth-child(3) li,
+.iPhone-inside ul:nth-child(2) li,
+.iPhone-inside ul:nth-child(3) li,
+.mac-inside ul:nth-child(2) li,
+.mac-inside ul:nth-child(3) li,
+.watch-inside ul:nth-child(2) li,
+.watch-inside ul:nth-child(3) li,
+.tvhome-inside ul:nth-child(2) li,
+.tvhome-inside ul:nth-child(3) li,
+.Support-inside ul:nth-child(2) li,
+.Support-inside ul:nth-child(3) li {
+    color: #ffffffd6;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.store-inside ul li:first-child,
+.Accessories-inside ul li:first-child,
+.AirPodes-inside ul li:first-child,
+.Entertainment-inside ul li:first-child,
+.iPad-inside ul li:first-child,
+.iPhone-inside ul li:first-child,
+.mac-inside ul li:first-child,
+.watch-inside ul li:first-child,
+.tvhome-inside ul li:first-child,
+.Support-inside ul li:first-child,
+.cart-inside div p {
+    color: #86868b;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.store-inside ul li,
+.Accessories-inside ul li,
+.AirPodes-inside ul li,
+.Entertainment-inside ul li,
+.iPad-inside ul li,
+.iPhone-inside ul li,
+.mac-inside ul li,
+.watch-inside ul li,
+.tvhome-inside ul li,
+.Support-inside ul li {
+    padding: 10px;
+}
+
+.store-inside ul,
+.Accessories-inside ul,
+.AirPodes-inside ul,
+.Entertainment-inside ul,
+.iPad-inside ul,
+.iPhone-inside ul,
+.mac-inside ul,
+.watch-inside ul,
+.tvhome-inside ul,
+.Support-inside ul {
+    list-style-type: none;
+}
+
+.store-inside ul li,
+.Accessories-inside ul li,
+.AirPodes-inside ul li,
+.Entertainment-inside ul li,
+.iPad-inside ul li,
+.iPhone-inside ul li,
+.mac-inside ul li,
+.watch-inside ul li,
+.tvhome-inside ul li,
+.Support-inside ul li {
+    opacity: 0;
+    animation: fadeIn 0.1s ease-in-out forwards;
+    animation-delay: calc(var(--animation-order) * 0.15s);
+}
+
+.mac-inside {
+    height: 500px;
+}
+
+.iPad-inside,
+.Entertainment-inside,
+.Support-inside {
+    height: 450px;
+}
+
+.iPhone-inside,
+.Accessories-inside {
+    height: 400px;
+}
+
+.AirPodes-inside {
+    height: 320px;
+}
+
+
+
+.Search-inside {
+    height: 300px;
+    background-color: black;
+    display: flex;
+    width: 1213px;
+    flex-direction: row;
+    gap: 20px;
+    color: white;
+    margin-top: -39px;
+    padding-top: 80px;
+    position: absolute;
+    position: fixed;
+    top: 10px;
+    padding-left: 323px;
+    z-index: 1;
+    transform: translatey(-100%);
+    transition: transform 0.5s ease-in-out;
+}
+
+.cart-inside {
+    height: 300px;
+    background-color: black;
+    display: flex;
+    width: 1213px;
+    flex-direction: row;
+    gap: 20px;
+    color: white;
+    margin-top: -39px;
+    padding-top: 120px;
+    position: absolute;
+    position: fixed;
+    top: 10px;
+    padding-left: 323px;
+    z-index: 1;
+    transform: translatey(-550px);
+    transition: transform 0.5s ease-in-out;
+}
+
+.Search-inside div {
+    position: relative;
+    position: fixed;
+    top: 76px;
+    left: 276px;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.Search-inside div input {
+    background-color: #000000;
+    color: #D1D1D1;
+    font-size: 26px;
+    border: none;
+}
+
+.Search-inside div input:focus {
+    outline: none;
+}
+
+.Search-inside div:last-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 159px;
+    left: 286px;
+}
+
+
+.Search-inside div:last-child ul li {
+    list-style-type: none;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    padding-right: 1150px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: #ffffffd6;
+    font-size: 11px;
+    font-weight: 600;
+    gap: 5px;
+    transition: all 0.1s ease-in;
+}
+
+.Search-inside div:last-child ul li:not(:first-child):hover {
+    background-color: rgb(57, 57, 57);
+    cursor: pointer;
+    color: white;
+}
+
+.cart-inside div {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    position: relative;
+    left: -38px;
+}
+
+.cart-inside div ul li {
+    list-style-type: none;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cart-inside div ul li:first-child {
+    font-size: 15px;
+    color: #86868b;
+    font-weight: 400;
+}
+
+.cart-inside div ul li:not(:first-child) {
+    color: #ffffffd6;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cart-inside div ul li:not(:first-child):hover {
+    color: white;
+
+    svg {
+        fill: white;
+    }
+}
+
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.show-store-inside,
+.show-Accessories-inside,
+.show-AirPodes-inside,
+.show-Entertainment-inside,
+.show-iPad-inside,
+.show-iPhone-inside,
+.show-mac-inside,
+.show-watch-inside,
+.show-tvhome-inside,
+.show-Support-inside,
+.show-inside {
+    transform: translateY(0);
+}
+
+
+.pause_button {
+    position: relative;
+    top: -844px;
+    left: 1439px;
+    width: 20px;
+    transform: all 1s ease-in-out;
+}
+
+
+.first-rectangle {
+    background-image: url(Assets/Images/hero_iphone15pro__i70z9oz3hj2i_large_2x.jpg);
+    height: 600px;
+    width: 100%;
+    background-size: 3008px 624px;
+    background-position: center center;
+    margin-top: -40px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.videotext {
+    position: absolute;
+    top: 571px;
+    display: flex;
+    color: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    left: 34%;
+}
+
+.first-rectangle h1,
+.videotext h1 {
+    padding-top: 45px;
+    font-size: 56px;
+    font-weight: 600;
+}
+
+.first-rectangle h3,
+.videotext h3 {
+    padding-bottom: 15px;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.first-rectangle button:first-child,
+.iPhone15 button:first-child,
+.MacBook_Air button:first-child,
+.videotext button,
+.Watch button:first-child,
+.IPad button:first-child,
+.AirPodes_Pro button:first-child,
+.Trade_in button {
+    border: none;
+    background-color: #0071E3;
+    color: white;
+    height: 43px;
+    width: 128px;
+    font-size: 19px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.videotext button {
+    background-color: white;
+    color: black;
+}
+
+.first-rectangle button:last-child,
+.iPhone15 button:last-child,
+.MacBook_Air span button:last-child,
+.Watch span button:last-child,
+.IPad span button:last-child,
+.AirPodes_Pro span button:last-child {
+    border: 1px solid #0071E3;
+    background-color: rgba(255, 255, 255, 0);
+    color: #0071E3;
+    height: 43px;
+    margin-left: 10px;
+    width: 80px;
+    font-size: 19px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.first-rectangle button:last-child:hover,
+.iPhone15 button:last-child:hover,
+.MacBook_Air span button:last-child:hover,
+.IPad span button:last-child:hover,
+.Watch span button:last-child:hover,
+.AirPodes_Pro span button:last-child:hover {
+    color: white;
+    background-color: #0071E3;
+}
+
+.second-square {
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    padding-bottom: 0%;
+    gap: 15px;
+}
+
+.iPhone15 {
+    background-image: url(Assets/Images/hero_iphone15_announce__uuemlcwczn6u_large_2x.jpg);
+    background-position: bottom center;
+    background-size: 4000px 800px;
+    background-repeat: no-repeat;
+    height: 80vh;
+    width: 50vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.MacBook_Air,
+.Watch,
+.IPad,
+.AirPodes_Pro,
+.Trade_in {
+    background-image: url(Assets/Images/hero_macbook_air_m3__cp4t7pn8zqaa_large_2x.jpg);
+    background-repeat: no-repeat;
+    background-size: 2000px 600px;
+    background-position: center center;
+    height: 80vh;
+    width: 50vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.Watch {
+    background-image: url(Assets/Images/promo_apple_watch_series_9_order__b3u85rm9zf6u_large_2x.jpg);
+    background-size: 150% 100%;
+}
+
+.IPad {
+    background-image: url(Assets/Images/promo_ipad__fioegapg12qi_large_2x.jpg);
+    background-size: 1500px 100%;
+}
+
+.AirPodes_Pro {
+    background-image: url(Assets/Images/promo_airpods_pro_order__d8xv36p4uwae_large_2x.jpg);
+    background-size: 1500px 600px;
+}
+
+.Trade_in {
+    background-image: url(Assets/Images/promo_iphone_tradein__bugw15ka691e_large_2x.jpg);
+    background-size: 150% 100%;
+}
+
+.iPhone15 h1,
+.MacBook_Air h1,
+.IPad h1,
+.AirPodes_Pro h1 {
+    padding-top: 45px;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.iPhone15 h3,
+.MacBook_Air h3,
+.IPad h3,
+.Watch h3,
+.AirPodes_Pro h3,
+.Trade_in h3 {
+    padding-bottom: 15px;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.IPad h1,
+.Watch img {
+    padding-top: 20px;
+}
+
+.Trade_in img {
+    padding-top: 50px;
+}
+
+.Trade_in button {
+    width: 180px;
+}
+
+.Watch,
+.AirPodes_Pro {
+    color: white;
+}
+
+.animation_slide_page {
+    padding-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.first_image {
+    display: flex;
+    justify-content: center;
+}
+
+.left_image {
+    display: flex;
+    justify-content: center;
+}
+
+.right_image {
+    display: flex;
+    justify-content: center;
+}
